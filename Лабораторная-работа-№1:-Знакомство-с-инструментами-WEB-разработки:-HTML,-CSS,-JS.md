@@ -2,7 +2,7 @@
 
 **Цель** данной лабораторной работы - знакомство с инструментами построения пользовательских интерфейсов web-сайтов: HTML, CSS, JavaScript. В ходе выполнения работы, вам предстоит ознакомиться с кодом реализации простого калькулятора,  и затем выполнить задания по варианту.
 
-![prototype.png](%D0%9B%D0%A0%201%20HTML%20CSS%20JavaScript%20daef3aafc25e4a6281950ce630a625fb/prototype.png)
+![](https://github.com/sunzedd/Uni/blob/web-lab-01/lab_01/pic/prototype.png)
 
 ## HTML-разметка
 
@@ -28,8 +28,8 @@ HTML - это язык разметки, с помощью которого оп
 2. текст можно форматировать:
     
     ```html
-    <i> *Этот текст будет отображен курсивом* </i>
-    <b> **этот будет выделен жирным** </b>
+    <i> Этот текст будет отображен курсивом </i>
+    <b> этот будет выделен жирным </b>
     <u> а этот будет подчеркнут </u>
     ```
     
@@ -69,7 +69,7 @@ HTML - это язык разметки, с помощью которого оп
     
     Для создания ссылки используется парный тэг <a>. У него присутствует несколько атрибутов, позволяющих ссылку настроить:
     
-    - **`href`**- адрес ресурса, на который ссылка ссылается, например https://google.com
+    - `href`- адрес ресурса, на который ссылка ссылается, например https://google.com
     - `target` - в каком фрейме (окне) открывать документ, по умолчанию стоит в текущем.
         
         ```html
@@ -187,7 +187,8 @@ HTML-элементов существует большое количество
 
 Если открыть этот HTML-документ в браузере, мы получим не самый изящный калькулятор. Чтобы задать параметры внешнего вида элементов, необходимо использовать CSS.
 
-![nocss.png](%D0%9B%D0%A0%201%20HTML%20CSS%20JavaScript%20daef3aafc25e4a6281950ce630a625fb/nocss.png)
+
+![](https://github.com/sunzedd/Uni/blob/web-lab-01/lab_01/pic/nocss.png)
 
 ## CSS
 
@@ -225,7 +226,7 @@ CSS (***Cascading Style Sheets***) - каскадные таблицы стил�
     
     Теперь, при использовании тэга `<h1>` в HTML документе, ко всем заголовкам первого уровня будут применены заданные правила: синий цвет и размер шрифта в 12px.
     
-    ![css-header.png](%D0%9B%D0%A0%201%20HTML%20CSS%20JavaScript%20daef3aafc25e4a6281950ce630a625fb/css-header.png)
+    ![](https://github.com/sunzedd/Uni/blob/web-lab-01/lab_01/pic/css-header.png)
     
 
 1. **CSS id Selector**
@@ -278,8 +279,8 @@ CSS (***Cascading Style Sheets***) - каскадные таблицы стил�
     	Этот блок принадлежит только к классу my-large-italic
     </div>
     ```
-    
-    ![css-selectors.png](%D0%9B%D0%A0%201%20HTML%20CSS%20JavaScript%20daef3aafc25e4a6281950ce630a625fb/css-selectors.png)
+
+    ![](https://github.com/sunzedd/Uni/blob/web-lab-01/lab_01/pic/css-selectors.png)
     
 
 Также можно создать классовый селектор, дейсвующий только на конкретный тип HTML-элементов, например на параграфы:
@@ -314,7 +315,7 @@ p.my-large-italic {
 </body>
 ```
 
-Второй, более предпочтительный, вариант - описание CSS стилей в отдельном файле, подключить который к HTML-документу можно сославшись на него в секции <head>:
+Второй, более предпочтительный, вариант - описание CSS стилей в отдельном файле, подключить который к HTML-документу можно сославшись на него в секции `head`:
 
 ```html
 <head> 
@@ -401,42 +402,42 @@ p.my-large-italic {
     
     ```html
     ...
-    **<button id="btn_7" class="my-btn">7</button>
+    <button id="btn_7" class="my-btn">7</button>
     <button id="btn_8" class="my-btn">8</button>
     <button id="btn_9" class="my-btn">9</button>
-    ...**
+    ...
     ```
     
 2. Кнопки второстепенных операций (C, +/-, %) принадлежат классам `my-btn` и `secondary`:
     
     ```html
     ...
-    <button **id="btn_cancel"** class="my-btn secondary">C</button>
-    <button **id="btn_sign"** class="my-btn secondary">+/-</button>
-    <button **id="btn_percent"** class="my-btn secondary">%</button>
+    <button id="btn_cancel" class="my-btn secondary">C</button>
+    <button id="btn_sign" class="my-btn secondary">+/-</button>
+    <button id="btn_percent" class="my-btn secondary">%</button>
     ...
     ```
     
 3. Кнопки первостепенных операций принадлежат к классам `my-btn` и `primary`:
     
     ```html
-    <button **id="btn_mult"** class="my-btn primary">x</button>
+    <button id="btn_mult" class="my-btn primary">x</button>
     ...
-    <button **id="btn_minus"** class="my-btn primary">-</button>
+    <button id="btn_minus" class="my-btn primary">-</button>
     ...
-    <button **id="btn_plus"** class="my-btn primary">+</button>
+    <button id="btn_plus" class="my-btn primary">+</button>
     ```
     
 4. Кнопка “=” дополнительно относится еще и к классу `execute`:
     
     ```html
-    <button **id="btn_equal"** class="my-btn primary execute">=</button>
+    <button id="btn_equal" class="my-btn primary execute">=</button>
     ```
     
 5. Блок с экраном калькулятора относим к классу `result`:
     
     ```html
-    <div **id="result"** class="result">
+    <div id="result" class="result">
     	0
     </div>
     ```
